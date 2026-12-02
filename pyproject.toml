@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "erebortools"
-version = "0.2.0"
+version = "0.3.0"
 description = "Erebor global-fit utilities and runs catalog website"
 requires-python = ">=3.12"
 dependencies = [
@@ -19,12 +19,14 @@ dependencies = [
 # phentax is on TestPyPI: uv reads the [tool.uv] index below; plain pip needs
 #   --extra-index-url https://test.pypi.org/simple/
 globalfit = [
-  "gpubackendtools @ git+https://github.com/Erebor-L2D/GPUBackendTools.git@v0.1.1.post2",
-  "eryn @ git+https://github.com/Erebor-L2D/Eryn.git@v1.2.7.post1",
-  "lisaanalysistools @ git+https://github.com/Erebor-L2D/LISAanalysistools.git@v1.2.8.post4",
-  "gbgpu @ git+https://github.com/Erebor-L2D/GBGPU.git@v1.2.5.post1",
+  "gpubackendtools @ git+https://github.com/Erebor-L2D/GPUBackendTools.git@v0.1.1.post3",
+  "eryn @ git+https://github.com/Erebor-L2D/Eryn.git@v1.2.7.post2",
+  "lisaanalysistools @ git+https://github.com/Erebor-L2D/LISAanalysistools.git@v1.2.8.post5",
+  "gbgpu @ git+https://github.com/Erebor-L2D/GBGPU.git@v1.2.5.post2",
+  "ereborpriors @ git+https://github.com/Erebor-L2D/erebor-priors@v0.1.2",
   "bbhx",
-  "phentax==0.1.1b5",
+  "phentax==1.0.1",
+  "fastemriwaveforms==2.0.0",
   "setuptools_scm",
   "scikit_build_core"
 ]
