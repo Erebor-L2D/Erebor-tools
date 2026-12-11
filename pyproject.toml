@@ -39,11 +39,22 @@ name = "testpypi"
 url = "https://test.pypi.org/simple/"
 explicit = true            # only used by packages that opt in via [tool.uv.sources]
 
+[tool.uv]
+build-constraint-dependencies = [
+  "gpubackendtools @ git+https://github.com/Erebor-L2D/GPUBackendTools.git@v0.1.1.post3",
+  "lisaanalysistools @ git+https://github.com/Erebor-L2D/LISAanalysistools.git@v1.2.8.post5",
+  "eryn @ git+https://github.com/Erebor-L2D/Eryn.git@v1.2.7.post2",
+]
+
 [tool.uv.sources]
 phentax = { index = "testpypi" }
+
+[tool.uv.extra-build-dependencies]
+gbgpu = ["gpubackendtools", "eryn"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
